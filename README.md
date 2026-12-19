@@ -31,23 +31,6 @@ Needs Android 6.0 or newer.
 
 You can also use **Share → Furigana**. The app shows a short guide the first time you open it.
 
-## Updates with Obtainium (optional)
-
-1. Install Obtainium from https://github.com/ImranR98/Obtainium/releases (file ending in `.apk`).
-2. In Obtainium tap **Add app**, paste this page's link into **App source URL**, tap **Add**, then **Install**.
-3. When a new version is out, Obtainium tells you. Tap **Update**.
-
-## Check the file is genuine (optional)
-
-Every release is signed with the same key. Its SHA-256 certificate fingerprint is:
-
-```
-9E:FB:3E:77:C6:25:4E:83:31:C8:07:76:85:A0:FE:5D:E8:DF:43:3C:2B:26:BE:01:7B:51:CB:80:B4:1E:4A:97
-```
-
-In Obtainium you can paste it into **Expected signing certificate hashes** so it only ever installs this app's real updates.
-Each release also lists the file's own SHA-256 checksum.
-
 ## Credits
 
 Dictionary data: JMdict, KANJIDIC2 and JMnedict by the Electronic Dictionary Research and Development Group (EDRDG), used under the EDRDG licence (CC BY-SA 4.0).
